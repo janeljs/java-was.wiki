@@ -11,8 +11,10 @@
 
 ### Branch
 ||Local|Origin|Upstream|
-|--|--|--|--|--
-
+|---|---|---|---|
+|URL|  |janeljs/java-was|codesquad-members-2021|
+|Branch|개인,step |dev, ShionJane|ShionJane|
+|Rule|개인의 branch에서 작업|완성된 기능 dev에 push|origin dev를 upstream ShionJane에 PR|
 
 ### 커밋 메시지 작성 규칙
 - feat, refactor 등 커밋 템플릿 이용
