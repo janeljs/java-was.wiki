@@ -13,7 +13,7 @@
 ||Local|Origin|Upstream|
 |---|---|---|---|
 |URL|  |janeljs/java-was|codesquad-members-2021|
-|Branch|개인(예시: step1-s) |dev, ShionJane|ShionJane|
+|Branch|개인(예시: step1-s) |dev, ShionJane, 개인(예시: step1-s)|ShionJane|
 |Rule|개인의 branch에서 작업|완성된 기능 dev에 push <br/> 코드 리뷰 후 머지받으면 ShionJane에 rebase|origin dev를 upstream ShionJane에 PR|
 
 ### 커밋 메시지 작성 규칙
