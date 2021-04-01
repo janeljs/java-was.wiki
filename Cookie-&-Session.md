@@ -15,3 +15,11 @@
 ### 헤더 필드
 - 리스폰스: Set-Cookie : 상태 관리 개시를 위한 쿠키 정보
 - 리퀘스트: Cookie : 서버에서 수신한 쿠키 정보
+
+
+> @janeljs 그럼 한가지 더, 왜 세션 ID 키 값은 spring-session 도 아니고 java-session 도 아니고 jsessionid 가 됐을까요? 원래라면 세션 아이디를 발급하고 관리하는 책임은 누가 지는지, 또 왜 그렇게 됐는지, 잠재적인 장애 유발 요인은 어디에 있을지도 고민해 주세요.
+
+
+***Source***
+- 그림으로 배우는 Http & Network
+- [Control the Session with Spring Security](https://www.baeldung.com/spring-security-session)
