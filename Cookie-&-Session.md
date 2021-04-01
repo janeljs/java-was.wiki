@@ -20,6 +20,6 @@
 > @janeljs 그럼 한가지 더, 왜 세션 ID 키 값은 spring-session 도 아니고 java-session 도 아니고 jsessionid 가 됐을까요? 원래라면 세션 아이디를 발급하고 관리하는 책임은 누가 지는지, 또 왜 그렇게 됐는지, 잠재적인 장애 유발 요인은 어디에 있을지도 고민해 주세요.
 
 
-***Source***
-- 그림으로 배우는 Http & Network
-- [Control the Session with Spring Security](https://www.baeldung.com/spring-security-session)
+톰캣의 경우 JSESSIONID 라는 쿠키가 있는데 이것이 세션을 유지시켜주는 역할을 한다.
+
+JSESSIONID:톰캣 컨테이너에서 세션을 유지하기 위해 발급하는 키 &rarr; 서블릿 컨테이너가 있는 웹서버에 접속한 여러 사용자 각각의 세션 공간을 관리하기 위해 만들어짐
